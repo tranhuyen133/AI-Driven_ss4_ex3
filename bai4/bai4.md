@@ -1,7 +1,7 @@
 # Bài 4: Không tin lời "đã xong"
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Trần Thị Khánh Huyền
+Lớp: HNCNTT3
 
 ## Tình huống
 
